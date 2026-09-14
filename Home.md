@@ -11,7 +11,7 @@ Compact vehicle parts for [Create](https://modrinth.com/mod/create) on NeoForge 
 
 Also: [[ComputerCraft]] (the `transmission` peripheral).
 
-Every block has a Ponder scene: hover the item and hold W.
+Every block has a Ponder scene.
 
 ## Requirements
 

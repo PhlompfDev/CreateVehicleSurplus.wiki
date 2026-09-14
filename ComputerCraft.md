@@ -18,12 +18,10 @@ Refusal reasons:
 
 | Reason | Meaning |
 |---|---|
-| `cooldown` | the last shift was less than 4 ticks ago |
+| `cooldown` | shifted too recently |
 | `neutral_hold` | the Neutral face is held |
 | `analog_override` | the Analog face has a signal |
 | `limit` | already in the lowest or highest gear |
-
-`setGear` with an unknown label raises an error. Asking for the current gear returns `true`.
 
 ## Example
 
