@@ -1,6 +1,6 @@
 # Fuel Tank
 
-## Recipe
+**Recipe**
 
 <img width="376" height="193" alt="image" src="https://github.com/user-attachments/assets/332026af-23c5-44f6-b8b8-9b8f60ce45c2" />
 
