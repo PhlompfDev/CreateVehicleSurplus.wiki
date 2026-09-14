@@ -5,7 +5,6 @@ Compact vehicle parts for [Create](https://modrinth.com/mod/create) on NeoForge 
 ## Blocks
 
 - [[Fuel Tank]]: feeds the Diesel Generators engines and Propulsion thrusters touching it by itself.
-- [[Long Fuel Tank]]: the Fuel Tank lying down, for thin airframes.
 - [[Differential]]: a Gearbox whose outputs all turn the input's way.
 - [[Transmission]]: an inline gearbox shifted by frequency, redstone or computer.
 
