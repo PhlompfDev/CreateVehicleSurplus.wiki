@@ -7,6 +7,7 @@ Compact vehicle parts for [Create](https://modrinth.com/mod/create) on NeoForge 
 - [[Fuel Tank]]: feeds the Diesel Generators engines and Propulsion thrusters touching it by itself.
 - [[Differential]]: a Gearbox whose outputs all turn the input's way.
 - [[Transmission]]: an inline gearbox shifted by frequency, redstone or computer.
+- [[Gimbal Controller]]: keeps an Aeronautics vehicle from falling over sideways.
 
 Also: [[ComputerCraft]] (the `transmission` peripheral).
 
