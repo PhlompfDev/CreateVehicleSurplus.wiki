@@ -1,51 +1,38 @@
 # Transmission
 
-An inline gearbox for a vehicle's driveline: rotation goes in one shaft end and comes out the other at the current gear. 
+An inline gearshift for a vehicle's driveline: rotation goes in one shaft end and comes out the other at the current gear's speed.
 
 ## Gears
 
-| Gear | Wheel shows | Ratio | Output at 192 RPM in |
-|---|---|---|---|
-| Reverse | R | -1 | -192 |
-| Neutral | N | 0 (disconnected) | 0 |
-| 1/4 | 1 | 0.25 | 48 |
-| 1/2 | 2 | 0.5 | 96 |
-| 3/4 | 3 | 0.75 | 144 |
-| 1:1 | 4 | 1 | 192 |
+Each gear is a set output speed, whatever the input speed:
 
-- Every gear is a reduction, so shifting can never push the driveline over Create's speed limit.
-- Either end can be the input. 
-- Goggles show the gear, both speeds and what is in control.
-- No stress impact.
+| Gear | Default |
+|---|---|
+| 1 | 32 RPM |
+| 2 | 64 RPM |
+| 3 | 128 RPM |
+| 4 | 256 RPM |
+
+- Shift-right-click with an empty hand to set the four speeds (1–256 RPM).
+- Either end can be the input.
+- Stress: 0.25 SU per RPM of output.
+- Goggles show the gear, the direction and both speeds.
 
 ## Faces
 
-Each long face has a role, marked on it:
-
 | Mark | Role | A signal on it |
 |---|---|---|
-| ▲ | Up | shifts up one gear per pulse |
-| ▼ | Down | shifts down one gear per pulse |
-| A | Analog | picks the gear by signal strength (below) |
-| N | Neutral | shifts to Neutral; while held, keeps it there |
+| ▲ | Up | shifts up one gear; held, keeps shifting |
+| ▼ | Down | shifts down one gear; held, keeps shifting |
+| F | Forward | while held, the output turns the input's way |
+| R | Reverse | while held, the output turns the other way |
 
-- Up is opposite Down, and Analog opposite Neutral.
-
-### Analog strengths
-
-| Strength | 1–2 | 3–5 | 6–8 | 9–11 | 12–13 | 14–15 |
-|---|---|---|---|---|---|---|
-| Gear | R | N | 1/4 | 1/2 | 3/4 | 1:1 |
-
-### Priority
-
-A held Neutral signal beats everything. Otherwise, while the Analog face has a signal, it sets the gear and Up/Down pulses and computers are refused. Releasing Neutral hands control to Analog if it has a signal, or stays in Neutral.
+- With neither Forward nor Reverse powered, or both, the Transmission is in Neutral: the output is disconnected.
+- Up is opposite Down, and Forward opposite Reverse.
 
 ## Frequencies
 
-Every face has two built-in Redstone Link slots.
-
-Put a Redstone Link or a Linked Controller on the same frequency pair to control that face. For example, two Linked Controller buttons tuned to the Up and Down faces make a paddle shifter.
+Every face has two built-in Redstone Link slots. For example, Linked Controller buttons tuned to all four faces make a full set of driving controls.
 
 Wired redstone into a face works too. If a face gets both, the stronger signal counts.
 

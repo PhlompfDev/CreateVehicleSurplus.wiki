@@ -6,28 +6,32 @@ With CC: Tweaked installed, a [[Transmission]] next to a computer, or on a wired
 
 | Method | Returns |
 |---|---|
-| `getGear()` | the current gear: `"R"`, `"N"`, `"1/4"`, `"1/2"`, `"3/4"` or `"1"` |
-| `getGears()` | all gear labels, lowest first |
-| `setGear(label)` | `true`, or `false` and a reason |
+| `getGear()` | the current gear, `1` to `4` |
+| `setGear(n)` | `true`, or `false` and a reason |
 | `shiftUp()`, `shiftDown()` | `true`, or `false` and a reason |
-| `getRatio()` | output speed ÷ input speed, e.g. `0.5` (`-1` in reverse) |
+| `getDirection()` | `"forward"`, `"reverse"` or `"neutral"` |
+| `setDirection(d)` | `true`, or `false` and a reason |
+| `getGearSpeeds()` | the four gear speeds in RPM |
+| `setGearSpeed(n, rpm)` | the speed stored (kept within 1–256) |
 | `getInputSpeed()`, `getOutputSpeed()` | RPM |
-| `getControl()` | `"free"`, `"analog"` or `"neutral_hold"` |
+
+A direction set by a computer holds until a Forward or Reverse face is powered.
 
 Refusal reasons:
 
 | Reason | Meaning |
 |---|---|
 | `cooldown` | shifted too recently |
-| `neutral_hold` | the Neutral face is held |
-| `analog_override` | the Analog face has a signal |
-| `limit` | already in the lowest or highest gear |
+| `limit` | already in 1st or 4th gear |
+| `redstone_override` | a Forward or Reverse face is powered |
 
 ## Example
 
 ```lua
 local t = peripheral.find("transmission")
-local ok, reason = t.setGear("1/2")
+t.setGearSpeed(1, 48)
+t.setDirection("forward")
+local ok, reason = t.setGear(2)
 if not ok then print("refused: " .. reason) end
 print(t.getGear(), t.getOutputSpeed() .. " RPM")
 ```
