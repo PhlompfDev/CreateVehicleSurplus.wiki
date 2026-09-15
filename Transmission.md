@@ -2,6 +2,9 @@
 
 An inline gearbox for a vehicle's driveline: rotation goes in one shaft end and comes out the other at the current gear. 
 
+<img width="558" height="474" alt="java_ddQH6sPRYb" src="https://github.com/user-attachments/assets/eb8cd6a8-1c17-4d5a-80f6-144bdd07c1ac" />
+
+
 ## Gears
 
 | Gear | Wheel shows | Ratio | Output at 192 RPM in |
