@@ -14,6 +14,11 @@ redstone. Off an Aeronautics vehicle it just spins.
 One Gimbal Controller rights a bike or a small car. If a vehicle still tips, add another: they
 share the work.
 
+## Reading the gyroscope
+
+The outer frame stays level with the world while the vehicle leans. The inner frame tips the
+harder it is working. The rotor spins with the shaft and stops when the block is switched off.
+
 ## Goggles
 
 - **Balancing, leaning N°**: on a vehicle and working.
