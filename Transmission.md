@@ -14,9 +14,7 @@ Each gear is a set output speed, whatever the input speed:
 | 4 | 256 RPM |
 
 - Shift-right-click with an empty hand to set the four speeds (1–256 RPM).
-- Either end can be the input.
 - Stress: 0.25 SU per RPM of output.
-- Goggles show the gear, the direction and both speeds.
 
 ## Faces
 
@@ -28,7 +26,6 @@ Each gear is a set output speed, whatever the input speed:
 | R | Reverse | while held, the output turns the other way |
 
 - With neither Forward nor Reverse powered, or both, the Transmission is in Neutral: the output is disconnected.
-- Up is opposite Down, and Forward opposite Reverse.
 
 ## Frequencies
 
@@ -42,4 +39,3 @@ With CC: Tweaked installed, the Transmission is a `transmission` peripheral. See
 
 ## Recipe
 
-Shapeless: Brass Casing, Gearshift, Redstone Link, Large Cogwheel.
